@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MEGA — 使用教程</title>
+    <style>
+        :root{
+            --bg:#ffffff;
+            --card:#f6f6f6;
+            --muted:#666;
+            --accent:#111;
+            --max-width:900px;
+        }
+        html,body{height:100%;margin:0;font-family: -apple-system, BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft Yahei",Arial,sans-serif;background:var(--bg);color:#222;}
+        .container{max-width:var(--max-width);margin:36px auto;padding:20px;}
+        .card{background:var(--card);border-radius:12px;padding:22px;border:1px solid rgba(0,0,0,0.06);}
+        h1{margin:0 0 12px 0;font-size:22px}
+        .step{display:flex;flex-direction:column;gap:12px;margin:18px 0}
+        .step img{width:100%;max-width:420px;height:auto;border-radius:8px;border:1px solid rgba(0,0,0,0.06);background:#fff;padding:6px}
+        .step .text{flex:1}
+        .note{
+            background: linear-gradient(180deg, #fff 0%, #fcfcf6 100%);
+            border-radius:10px;
+            padding:14px;
+            margin-top:14px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.03);
+            border:1px solid rgba(0,0,0,0.04);
+        }
+        .note-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+        .note-icon{width:36px;height:36px;border-radius:50%;background:#fff6f4;border:1px solid rgba(0,0,0,0.04);display:inline-flex;align-items:center;justify-content:center;color:#d84a3a;font-weight:700}
+        .note h3{margin:0;font-size:16px}
+        .note ul{margin:10px 0 0 0;padding:0 18px;color:var(--muted);line-height:1.6}
+        .note ul li{margin:8px 0;position:relative;padding-left:18px}
+        .note ul li:before{content:'•';position:absolute;left:0;top:0;color:#d84a3a;font-weight:700}
+        a.button{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;margin-top:12px}
+        @media (max-width:720px){ .step{flex-direction:column} .step img{width:100%} }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card" role="main" aria-labelledby="tutorial-title">
+            <h1 id="tutorial-title">使用教程 — 绑定并使用 Zepp Life</h1>
+            <p class="subtitle" style="color:var(--muted)">按下面步骤操作，完成 Zepp Life 账号注册与微信绑定。</p>
+
+            <div class="step">
+                <div class="text"><strong>1. 打开 App Store 搜索下载 Zepp Life 软件</strong><br/>在 App Store 或应用市场中搜索并下载安装官方 Zepp Life 客户端。</div>
+                <img src="images/1.png" alt="在 App Store 搜索 Zepp Life" />
+            </div>
+
+            <div class="step">
+                <div class="text"><strong>2. 使用邮箱注册账号</strong><br/>请使用电子邮箱注册账号，不要使用微信或其他第三方平台注册；邮箱注册能保证后续绑定与恢复。</div>
+                <div class="images">
+                    <img src="images/2.png" alt="使用邮箱注册 - 步骤 A" />
+                    <img src="images/3.png" alt="使用邮箱注册 - 步骤 B" />
+                </div>
+            </div>
+
+            <div class="step">
+                <img src="images/3.png" alt="注册登录并选择第三方接入" />
+                <div class="text"><strong>3. 注册并登录账号，选择第三方接入</strong><br/>完成账号注册后登录，找到第三方接入或帐号绑定入口。</div>
+            </div>
+
+            <div class="step">
+                <img src="images/4.png" alt="扫码绑定微信" />
+                <div class="text"><strong>4. 扫码绑定你的微信</strong><br/>用微信扫描页面提供的二维码，按提示完成绑定授权。</div>
+            </div>
+
+            <div class="step">
+                <img src="images/5.png" alt="关注公众号" />
+                <div class="text"><strong>5. 绑定后关注公众号，完成流程</strong><br/>扫码后会关注相关公众号，关注成功即完成绑定。</div>
+            </div>
+
+            <div class="step">
+                <img src="images/6.png" alt="完成" />
+                <div class="text"><strong>完成</strong><br/>到这一步绑定已完成，你可以返回工具继续使用。</div>
+            </div>
+
+            <div class="note" role="note" aria-label="注意事项">
+                <div class="note-head">
+                    <div class="note-icon" aria-hidden="true">⚠</div>
+                    <h3>注意事项</h3>
+                </div>
+                <ul>
+                    <li>Zepp Life 的步数可能显示比实际稍大，建议单次调整不要超过 60000 步；尽量不要超过 90000 步。</li>
+                    <li>使用本工具后，真实当天步数不会减少（工具仅用于增加步数）。</li>
+                    <li>本工具仅用于学习和测试，请勿将其用于任何非法用途或欺骗性活动。</li>
+                </ul>
+            </div>
+
+            <a class="button" href="index.html" aria-label="返回工具">返回工具</a>
+        </div>
+    </div>
+</body>
+</html>
+
